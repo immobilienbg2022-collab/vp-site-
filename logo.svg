@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="100" viewBox="0 0 520 100" role="img" aria-labelledby="title">
 <title id="title">V.P. Construct Ltd</title>
 <defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe47a"/><stop offset="1" stop-color="#d99a17"/></linearGradient></defs>
-<g fill="none" stroke="url(#gold)" stroke-linecap="square" stroke-linejoin="miter"><path stroke-width="6" d="M8 47 57 8l50 39M23 45v20h68V45M51 64V50h15v14"/></g><text x="126" y="52" fill="url(#gold)" font-family="Georgia,serif" font-size="30" font-weight="700">V.P. CONSTRUCT LTD</text><path d="M125 68h378" stroke="url(#gold)" stroke-width="3"/>
+<g fill="none" stroke="url(#gold)" stroke-linecap="square" stroke-linejoin="miter"><path stroke-width="6" d="M8 47 57 8l50 39M23 45v20h68V45M51 64V50h15v14"/></g><text x="126" y="52" fill="url(#gold)" font-family="Georgia,serif" font-size="22" font-weight="700">V.P. CONSTRUCT LTD</text><path d="M125 68h378" stroke="url(#gold)" stroke-width="3"/>
 </svg>
 
